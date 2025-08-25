@@ -1,0 +1,26 @@
+name: ai_translater
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.9.0
+  flutter_tts: ^4.2.3
+  box: ^0.3.7
+  hive: ^2.2.3
+  get_it: ^8.2.0
+  flutter_bloc: ^9.1.1
+  language_picker: ^0.4.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
